@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio | Coffee Yansu</title>
+  <link rel="icon" type="image/png" href="imagen/favicon.png" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <i class="bi bi-cup-hot-fill text-warning"></i>
+        <span>Coffee Yansu</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div id="carouselPortada" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselPortada" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselPortada" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselPortada" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="imagen/Banner1.jpeg" class="d-block w-100 hero-carousel-img" alt="Café, waffles y crepes en Coffee Yansu" />
+        <div class="carousel-caption text-start pb-4">
+          <span class="badge bg-warning text-dark mb-2"><i class="bi bi-stars me-1"></i>Café, waffles y crepes</span>
+          <h1 class="display-5 fw-bold">COFFEE YANSU</h1>
+          <p class="lead">Café de altura, waffles crujientes y crepes preparados al momento en cada visita.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="contacto.html" class="btn btn-warning fw-semibold">
+              <i class="bi bi-chat-dots-fill me-1"></i>Escríbenos
+            </a>
+            <a href="nosotros.html" class="btn btn-outline-light">
+              <i class="bi bi-book me-1"></i>Conoce nuestra historia
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="imagen/Banner2.webp" class="d-block w-100 hero-carousel-img" alt="Waffles y crepes artesanales en Coffee Yansu" />
+        <div class="carousel-caption pb-4">
+          <h2 class="fw-bold">Waffles y Crepes al Momento</h2>
+          <p>Masa fresca, texturas doradas y combinaciones dulces o saladas para acompañar tu café.</p>
+          <a href="tienda.html" class="btn btn-primary">
+            <i class="bi bi-bag-fill me-1"></i>Explorar Tienda
+          </a>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="imagen/Banner3.webp" class="d-block w-100 hero-carousel-img" alt="Café de origen y métodos filtrados en Coffee Yansu" />
+        <div class="carousel-caption text-end pb-4">
+          <h2 class="fw-bold">Café de Origen y Maridajes</h2>
+          <p>Descubre cómo combinar tu café favorito con nuestros waffles y crepes en el blog.</p>
+          <a href="blog.html" class="btn btn-success">
+            <i class="bi bi-journal-text me-1"></i>Ir al Blog
+          </a>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselPortada" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselPortada" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+
+  <section class="container my-5">
+    <div class="p-4 p-md-5 bg-white rounded-3 shadow-sm border">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <span class="badge text-bg-danger mb-2">
+            <i class="bi bi-fire me-1"></i>PROMOCIÓN DE TEMPORADA
+          </span>
+          <h2 class="h3 fw-bold mb-2">Combo Yansu: Café + Waffle o Crepe</h2>
+          <p class="text-muted mb-3">
+            Disfruta un espresso doble o café filtrado acompañado de un waffle recién horneado o un crepe artesanal.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="tienda.html" class="btn btn-outline-dark btn-sm"><i class="bi bi-person me-1"></i>Personal</a>
+            <a href="tienda.html" class="btn btn-outline-dark btn-sm"><i class="bi bi-people me-1"></i>Dúo</a>
+            <a href="tienda.html" class="btn btn-outline-dark btn-sm"><i class="bi bi-house-heart me-1"></i>Familiar</a>
+          </div>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a href="tienda.html" class="btn btn-dark btn-lg">
+            <i class="bi bi-cup-hot me-2"></i>Ver en Tienda
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container mb-5">
+    <div class="d-flex justify-content-between align-items-end mb-4">
+      <div>
+        <h2 class="fw-bold mb-1">FAVORITOS DE LA CASA</h2>
+        <p class="text-muted mb-0">Café de especialidad, waffles y crepes servidos cada día en Coffee Yansu.</p>
+      </div>
+      <span class="badge bg-secondary"><i class="bi bi-geo-alt-fill me-1"></i>Café · Waffles · Crepes</span>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="imagen/capuccino.webp" class="card-img-top img-fluid" alt="Café de Especialidad Yansu" />
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title fw-bold">CAFÉ DE ESPECIALIDAD</h3>
+            <p class="card-text text-muted flex-grow-1">
+              Espresso y filtrados de altura con notas a cacao y caramelo.
+            </p>
+            <a href="tienda.html" class="btn btn-primary mt-2">
+              <i class="bi bi-bag-plus me-1"></i>Pedir ahora
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="imagen/waffle.webp" class="card-img-top img-fluid" alt="Waffles Artesanales Yansu" />
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title fw-bold">WAFFLES ARTESANALES</h3>
+            <p class="card-text text-muted flex-grow-1">
+              Dorados por fuera y suaves por dentro, servidos calientes con toppings a elección.
+            </p>
+            <a href="tienda.html" class="btn btn-primary mt-2">
+              <i class="bi bi-bag-plus me-1"></i>Pedir ahora
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="imagen/crepe.webp" class="card-img-top img-fluid" alt="Crepes de la Casa Yansu" />
+          <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title fw-bold">CREPES</h3>
+            <p class="card-text text-muted flex-grow-1">
+              Crepes finos preparados al momento con rellenos dulces y salados.
+            </p>
+            <a href="blog.html" class="btn btn-outline-primary mt-2">
+              <i class="bi bi-info-circle me-1"></i>Más información
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 mt-auto">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <p class="mb-0 small">Coffee Yansu - Café, waffles y crepes.</p>
+      <div class="d-flex gap-3">
+        <a href="index.html" class="link-light text-decoration-none small">Inicio</a>
+        <a href="nosotros.html" class="link-light text-decoration-none small">Nosotros</a>
+        <a href="contacto.html" class="link-light text-decoration-none small">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
